@@ -1,0 +1,14 @@
+{
+  "rows": 10194,
+  "columns": 18,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "unique_order_ids": 8549,
+  "invalid_financial_rows": 0,
+  "nonpositive_units": 0,
+  "unmapped_factory_rows": 0,
+  "order_date_min": "2024-01-02",
+  "order_date_max": "2025-12-31",
+  "ship_date_min": "2026-06-30",
+  "ship_date_max": "2030-06-28"
+}
